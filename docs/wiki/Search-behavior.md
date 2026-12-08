@@ -1,7 +1,5 @@
 # Search behavior
 
-Written against v1.0.1.
-
 The plugin changes SearchWP through four SearchWP filters. Each section below names the filter, what it does and the setting it reads. SearchWP's own documentation for multisite search is at [searchwp.com/documentation/multisite](https://searchwp.com/documentation/multisite/).
 
 | Filter | Priority | Effect |

@@ -1,7 +1,5 @@
 # Type filter links
 
-Written against v1.0.1.
-
 `uamswp_search_post_type_links()` returns an HTML list with one item per source in SearchWP's `default` engine, plus **All**. The current item is plain text; every other item is a link. A theme's search template prints it above the results, so a reader can narrow a search to one type. The links set the `type` query argument described in [Search behavior](Search-behavior.md#narrowing-results-to-one-type).
 
 The plugin defines the function but never prints it; the theme decides where it goes.
