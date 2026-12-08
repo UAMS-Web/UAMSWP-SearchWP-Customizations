@@ -1,7 +1,5 @@
 # Troubleshooting
 
-Written against v1.0.1.
-
 - [A search on the main site returns results from the main site only](#a-search-on-the-main-site-returns-results-from-the-main-site-only)
 - [The UAMS Search Settings page is missing from the admin menu](#the-uams-search-settings-page-is-missing-from-the-admin-menu)
 - [A search with a type argument returns no results](#a-search-with-a-type-argument-returns-no-results)

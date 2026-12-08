@@ -1,7 +1,5 @@
 # Settings
 
-Written against v1.0.1.
-
 The plugin adds one options page, on the network's main site (site ID 1) only. It is built with Advanced Custom Fields (ACF) options pages, so it appears only when ACF provides `acf_add_options_page()` (ACF Pro).
 
 | Item | Value |
