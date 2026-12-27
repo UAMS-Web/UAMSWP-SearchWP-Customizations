@@ -5,8 +5,9 @@ name: CI
 # Template: .claude/skills/code-quality/templates/ci.yml in UAMS-Web/uams-claude-skills.
 # This repository is public, so there is no RUN_REMOTE_CI gate. Mutation is on: a pull request mutates only
 # the PHP files it changes under `mutate-paths`, and a manual or scheduled run mutates everything `composer mutate` covers.
-# The phpcs job is off: the plugin has no phpcs setup. The download archive check runs from its own
-# workflow, download-archive.yml.
+# The phpcs job is off: the plugin has no phpcs setup. The download archive check runs in the chain, so a
+# failure fails `CI` (UAMS-Web/uams-claude-skills#1227); the repository has no scripts/check-download-archive.mjs,
+# so it runs the script the synced download-archive-check skill ships (#110).
 
 on:
   pull_request:
@@ -47,6 +48,8 @@ jobs:
       floor-lint-php: '8.2'
       floor-lint-command: git ls-files -z -- '*.php' ':(exclude)tests' | xargs -0 -n1 php -l > /dev/null
       pest-command: composer test:unit
+      download-archive: true
+      download-archive-command: node .claude/skills/download-archive-check/check-download-archive.mjs
 
   # The one check a ruleset requires from this workflow. Keep `needs:` naming the call;
   # scripts/check-templates.mjs in UAMS-Web/uams-claude-skills checks it.
