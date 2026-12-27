@@ -55,7 +55,7 @@ function uamswp_search_post_type_links(): string
         $source_type = $engine->get_source($source);
         $source_label = $source_type->get_label();
         // if ('KB Articles' === $source_label){
-        // 	$source_label = 'Knowlege Articles';
+        // 	$source_label = 'Knowledge Articles';
         // }
         // $label = $source_type['labels']['singular'];
         $post_type_name = $source_label;
