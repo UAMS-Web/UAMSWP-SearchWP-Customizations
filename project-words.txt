@@ -495,6 +495,8 @@ scopeless
 Scopus
 sddefault
 searchables
+# `searchwp`: part of this plugin's slug and main file name, uamswp-searchwp-customizations (american-english-prose, first category; #84).
+searchwp
 secretbox
 securelb
 sendgrid
@@ -588,6 +590,8 @@ uamshealth
 uamshealthmu
 uamsnow
 uamspeople
+# `uamswp`: part of this plugin's slug and main file name, uamswp-searchwp-customizations (american-english-prose, first category; #84).
+uamswp
 uamswppusher
 uasys
 ueberdosis
